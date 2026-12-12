@@ -10,7 +10,7 @@
   </p>
 
   <p align="center">
-    <a href="mailto:shaharyar.dev@gmail.com"><img src="https://img.shields.io/badge/DIRECT_MAIL-shaharyar.dev%40gmail.com-050811?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=0F172A" alt="Email" /></a>
+    <a href="mailto:shaharyarr.dev@gmail.com"><img src="https://img.shields.io/badge/DIRECT_MAIL-shaharyarr.dev%40gmail.com-050811?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=0F172A" alt="Email" /></a>
     <a href="https://github.com/Shahar-Yar095?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-050811?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0F172A" alt="Repositories" /></a>
     <img src="https://komarev.com/ghpvc/?username=Shahar-Yar095&style=for-the-badge&color=0891B2&labelColor=0F172A&label=SIGNAL+HITS" alt="Profile Views" />
   </p>
