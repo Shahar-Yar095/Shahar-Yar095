@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#090F1E"/>
+      <stop offset="100%" stop-color="#050B16"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="22%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="indigoGlow" cx="85%" cy="55%" r="45%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.45"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; r: 4.5; }
+        50% { opacity: 0.35; r: 6; }
+      }
+      @keyframes scan {
+        0% { transform: translateY(0px); opacity: 0; }
+        15% { opacity: 0.45; }
+        85% { opacity: 0.45; }
+        100% { transform: translateY(290px); opacity: 0; }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes bar1 { 0%,100%{height:14px;y:186px} 50%{height:32px;y:168px} }
+      @keyframes bar2 { 0%,100%{height:26px;y:174px} 50%{height:12px;y:188px} }
+      @keyframes bar3 { 0%,100%{height:18px;y:182px} 50%{height:36px;y:164px} }
+      @keyframes bar4 { 0%,100%{height:30px;y:170px} 50%{height:16px;y:184px} }
+      @keyframes bar5 { 0%,100%{height:20px;y:180px} 50%{height:28px;y:172px} }
+      .dot-pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+      .scanline { animation: scan 5.5s linear infinite; }
+      .orbit { transform-origin: 960px 160px; animation: spinSlow 24s linear infinite; }
+      .b1 { animation: bar1 1.6s ease-in-out infinite; }
+      .b2 { animation: bar2 1.9s ease-in-out infinite; }
+      .b3 { animation: bar3 1.4s ease-in-out infinite; }
+      .b4 { animation: bar4 2.1s ease-in-out infinite; }
+      .b5 { animation: bar5 1.7s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="320" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#cyanGlow)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#indigoGlow)"/>
+
+  <!-- Subtle Scanline -->
+  <rect class="scanline" x="16" y="14" width="1168" height="2" fill="url(#accentLine)"/>
+
+  <!-- Outer HUD Border & Corner Brackets -->
+  <rect x="12" y="12" width="1176" height="296" rx="10" fill="none" stroke="#1E293B" stroke-width="1.2"/>
+  <path d="M 12 42 L 12 22 Q 12 12 22 12 L 48 12" fill="none" stroke="#22D3EE" stroke-width="2.2"/>
+  <path d="M 1152 12 L 1178 12 Q 1188 12 1188 22 L 1188 42" fill="none" stroke="#22D3EE" stroke-width="2.2"/>
+  <path d="M 12 278 L 12 298 Q 12 308 22 308 L 48 308" fill="none" stroke="#818CF8" stroke-width="2.2"/>
+  <path d="M 1152 308 L 1178 308 Q 1188 308 1188 298 L 1188 278" fill="none" stroke="#818CF8" stroke-width="2.2"/>
+
+  <!-- Top Telemetry Bar -->
+  <circle class="dot-pulse" cx="46" cy="46" r="4.5" fill="#22D3EE"/>
+  <text x="62" y="50" class="mono" font-size="12" fill="#94A3B8" letter-spacing="1.8">SYS.ONLINE // NODE: SHAHAR-YAR095</text>
+  <text x="1152" y="50" text-anchor="end" class="mono" font-size="12" fill="#64748B" letter-spacing="1.5">BUILD v4.2 // PRODUCTION</text>
+  <line x1="36" y1="68" x2="720" y2="68" stroke="url(#accentLine)" stroke-width="1"/>
+
+  <!-- Hero Identity -->
+  <text x="42" y="138" class="sans" font-size="56" font-weight="800" fill="#F8FAFC" letter-spacing="2">SHAHAR YAR</text>
+  <text x="44" y="174" class="mono" font-size="16" font-weight="600" fill="#22D3EE" letter-spacing="2.4">FULL-STACK ENGINEER  //  SYSTEMS ARCHITECT</text>
+  <text x="44" y="206" class="sans" font-size="15" fill="#94A3B8">Designing high-throughput web apps, AI/RAG engines &amp; resilient cloud tooling.</text>
+
+  <!-- Tech Pill Badges -->
+  <g transform="translate(44, 234)">
+    <rect x="0" y="0" width="152" height="32" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <text x="76" y="20" text-anchor="middle" class="mono" font-size="11.5" fill="#E2E8F0">TS / NEXT.JS</text>
+
+    <rect x="164" y="0" width="142" height="32" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <text x="235" y="20" text-anchor="middle" class="mono" font-size="11.5" fill="#E2E8F0">NODE / PHP</text>
+
+    <rect x="318" y="0" width="156" height="32" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <text x="396" y="20" text-anchor="middle" class="mono" font-size="11.5" fill="#22D3EE">AI &amp; RAG CORE</text>
+
+    <rect x="486" y="0" width="166" height="32" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <text x="569" y="20" text-anchor="middle" class="mono" font-size="11.5" fill="#818CF8">SYSTEMS &amp; DB</text>
+  </g>
+
+  <!-- Right HUD Panel -->
+  <rect x="780" y="76" width="374" height="196" rx="10" fill="#0A101F" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="802" y="104" class="mono" font-size="11.5" fill="#64748B" letter-spacing="1.4">TELEMETRY // LIVE_STATUS</text>
+  <line x1="802" y1="116" x2="1132" y2="116" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Orbital Graphic -->
+  <circle cx="960" cy="160" r="56" fill="none" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4"/>
+  <g class="orbit">
+    <circle cx="960" cy="160" r="42" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="18 10"/>
+    <circle cx="1002" cy="160" r="3.5" fill="#22D3EE"/>
+  </g>
+
+  <!-- Animated Signal Bars -->
+  <g fill="#22D3EE" fill-opacity="0.85">
+    <rect class="b1" x="804" y="186" width="6" height="14" rx="2"/>
+    <rect class="b2" x="816" y="174" width="6" height="26" rx="2" fill="#38BDF8"/>
+    <rect class="b3" x="828" y="182" width="6" height="18" rx="2"/>
+    <rect class="b4" x="840" y="170" width="6" height="30" rx="2" fill="#818CF8"/>
+    <rect class="b5" x="852" y="180" width="6" height="20" rx="2"/>
+  </g>
+
+  <!-- HUD Metrics -->
+  <text x="804" y="232" class="mono" font-size="11" fill="#94A3B8">MODE   : <tspan fill="#F8FAFC">DARK_ARCHITECT</tspan></text>
+  <text x="804" y="252" class="mono" font-size="11" fill="#94A3B8">STATUS : <tspan fill="#22D3EE">SHIPPING_CODE</tspan></text>
+  <text x="1028" y="232" class="mono" font-size="11" fill="#94A3B8">LOC : <tspan fill="#F8FAFC">PK-BWP</tspan></text>
+  <text x="1028" y="252" class="mono" font-size="11" fill="#94A3B8">API : <tspan fill="#818CF8">ACTIVE</tspan></text>
+</svg>

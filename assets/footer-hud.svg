@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="100%" height="84">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0B1222"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="84" rx="10" fill="url(#fBg)"/>
+  <line x1="20" y1="2" x2="1180" y2="2" stroke="url(#fLine)" stroke-width="1.5"/>
+  <text x="600" y="38" text-anchor="middle" class="mono" font-size="13" fill="#E2E8F0" letter-spacing="2">EOF // SHAHAR-YAR095 · ENGINEERED FOR SPEED, CLARITY &amp; SCALE</text>
+  <text x="600" y="60" text-anchor="middle" class="mono" font-size="11" fill="#64748B" letter-spacing="1.5">OPEN TO HIGH-IMPACT ENGINEERING &amp; OPEN-SOURCE COLLABORATION</text>
+</svg>
