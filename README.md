@@ -1,81 +1,91 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20&height=210&section=header&text=Hi%20There,%20I'm%20Shahar%20Yar%20👋&fontSize=34&fontColor=ffffff&animation=fadeIn" width="100%" alt="Header" />
-  
-  <p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=50&lines=Full-Stack+Software+Engineer;Building+Scalable+Web+%26+Cloud+Apps;Open-Source+Developer+%26+Systems+Builder;TypeScript+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+PowerShell" alt="Typing Title" />
-  </p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:06b6d4&height=220&section=header&text=SHAHAR%20YAR&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=FULL-STACK%20ENGINEER%20%E2%9F%B6%20SYSTEMS%20ARCHITECT&descSize=15&descAlignY=60&animation=fadeIn" width="100%" alt="Shahar Yar Header" />
 
   <p align="center">
-    <a href="mailto:shaharyar.dev@gmail.com"><img src="https://img.shields.io/badge/Email-shaharyar.dev%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://github.com/Shahar-Yar095"><img src="https://img.shields.io/badge/GitHub-Shahar--Yar095-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-    <img src="https://komarev.com/ghpvc/?username=Shahar-Yar095&style=for-the-badge&color=0284c7&label=Profile+Views" alt="Profile Views" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=740&height=42&lines=%3E+initializing_workspace(%22Shahar-Yar095%22)...;%3E+stack%3A+TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+PHP+%E2%80%A2+MySQL;%3E+focus%3A+Full-Stack+Systems+%E2%80%A2+AI%2FRAG+%E2%80%A2+High-Speed+Tooling;%3E+status%3A+shipping+dark%2C+resilient%2C+production-grade+code" alt="Terminal Typing" />
+  </p>
+
+  <p align="center">
+    <a href="mailto:shaharyar.dev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-shaharyar.dev%40gmail.com-090D16?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=0F172A" alt="Email" /></a>
+    <a href="https://github.com/Shahar-Yar095"><img src="https://img.shields.io/badge/GITHUB-SHAHAR--YAR095-090D16?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0F172A" alt="GitHub" /></a>
+    <img src="https://komarev.com/ghpvc/?username=Shahar-Yar095&style=for-the-badge&color=0891B2&labelColor=0F172A&label=PROFILE+VIEWS" alt="Profile Views" />
   </p>
 </div>
 
 ---
 
-### 🚀 About Me
+### `01 // IDENTITY.TS`
 
-- 🔭 **Active Projects**:
-  - **[NeuroDoc AI](https://github.com/Shahar-Yar095/neurodoc-ai)**: Retrieval-Augmented Generation (RAG) Document Intelligence & Vector Knowledge Engine.
-  - **[Aura // Kinetic Scroll](https://github.com/Shahar-Yar095/aura-scroll)**: Awwwards-inspired smooth kinetic scroll & 3D parallax web showcase with real-time velocity telemetry.
-  - **[AeroLink Pro](https://github.com/Shahar-Yar095/AeroLink)**: Universal hardware-accelerated Android ⟷ PC data sync suite streaming at 100 MB/s.
-  - **[DevPulse](https://github.com/Shahar-Yar095/devpulse)**: Real-time distributed microservice & API health telemetry observability dashboard.
-  - **[TaskStream API](https://github.com/Shahar-Yar095/taskstream-api)**: High-throughput asynchronous background job scheduler with backoff retry mitigation.
-- 💡 **Core Expertise**: Full-Stack Architecture, RESTful API Design, React Ecosystems, TypeScript, High-Performance Systems & Clean Code.
-- 🛠️ **Learning & Exploring**: Distributed Systems, Cloud-Native Tooling, Docker Containers & Performance Profiling.
-- 🤝 **Collaboration**: Actively open to contributing to high-impact open-source initiatives and developer tooling.
-- ⚡ **Engineering Philosophy**: I build fast, resilient software with automated CI tests, strict error handling, and intuitive user experiences.
+```ts
+const developer = {
+  handle: "Shahar-Yar095",
+  name: "Shahar Yar",
+  role: "Full-Stack Software Engineer & Systems Builder",
+  location: "Bahawalpur, Pakistan",
+  focus: [
+    "High-Throughput Web & Cloud Architectures",
+    "AI / RAG Knowledge Engines & Developer Tooling",
+    "Real-Time Telemetry, Fintech & E-Commerce Platforms"
+  ],
+  mindset: "Minimal ceremony. Maximum signal. Built for speed and resilience."
+} as const;
+```
 
 ---
 
-### 🛠️ Languages, Tools & Technologies
+### `02 // TECH MATRIX`
 
 <div align="center">
-  <p><strong>Languages & Core Runtime</strong></p>
+  <p><code>CORE LANGUAGES & RUNTIMES</code></p>
   <p>
-    <img src="https://skillicons.dev/icons?i=ts,js,python,powershell,html,css" alt="Languages" />
+    <img src="https://skillicons.dev/icons?i=ts,js,php,python,powershell,html,css&theme=dark" alt="Languages" />
   </p>
 
-  <p><strong>Frameworks, Libraries & Full-Stack</strong></p>
+  <p><code>FRAMEWORKS & UI ENGINES</code></p>
   <p>
-    <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,vite" alt="Frameworks" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,vite&theme=dark" alt="Frameworks" />
   </p>
 
-  <p><strong>Database, Cloud & DevOps Tooling</strong></p>
+  <p><code>DATA, INFRASTRUCTURE & TOOLING</code></p>
   <p>
-    <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,git,github,vscode,postman,bash" alt="Tools & Cloud" />
+    <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,docker,git,github,vscode,postman,bash&theme=dark" alt="Tools & Cloud" />
   </p>
 </div>
 
 ---
 
-### 📊 GitHub Activity & Real-Time Performance
+### `03 // LIVE TELEMETRY`
 
 <div align="center">
-  <!-- Profile Performance Summary -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shahar-Yar095&theme=tokyonight" width="95%" alt="Profile Details" style="margin-bottom: 12px;" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shahar-Yar095&theme=github_dark" width="96%" alt="Profile Details" />
 </div>
 
-<div align="center" style="margin-top: 10px;">
-  <!-- Streak Counter -->
-  <img src="https://streak-stats.demolab.com/?user=Shahar-Yar095&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Streak" />
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Shahar-Yar095&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=38BDF8&currStreakLabel=22D3EE" width="75%" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shahar-Yar095&bg_color=0D1117&color=22D3EE&line=38BDF8&point=F8FAFC&area=true&hide_border=true" width="96%" alt="Contribution Graph" />
 </div>
 
 ---
 
-### 🌟 Featured Open-Source Projects
+### `04 // FEATURED SYSTEMS`
 
-| Project | Description | Tech Stack | Status |
+| System | Architecture & Purpose | Stack | State |
 | :--- | :--- | :--- | :--- |
-| **[NeuroDoc AI](https://github.com/Shahar-Yar095/neurodoc-ai)** | Retrieval-Augmented Generation (RAG) Document Intelligence & Vector Knowledge Engine with cosine citations. | `React`, `TypeScript`, `Node.js`, `RAG`, `Vector Search` | 🧠 AI Core |
-| **[Aura // Kinetic Scroll](https://github.com/Shahar-Yar095/aura-scroll)** | Awwwards-inspired smooth kinetic scroll & 3D parallax web showcase with real-time velocity telemetry. | `JavaScript`, `CSS3`, `Vite`, `Motion Design` | ✨ Creative |
-| **[AeroLink Pro](https://github.com/Shahar-Yar095/AeroLink)** | Universal high-speed Android ⟷ PC data transfer & backup engine with hardware ADB streaming up to 100 MB/s. | `PowerShell`, `WPF / XAML`, `ADB`, `Streaming` | 🚀 Active |
-| **[DevPulse](https://github.com/Shahar-Yar095/devpulse)** | Real-time microservice & API status monitor with latency trends and incident alert telemetry. | `React`, `TypeScript`, `Node.js`, `Express`, `Vite` | 🚀 Active |
-| **[TaskStream API](https://github.com/Shahar-Yar095/taskstream-api)** | Lightweight async background task processing queue with rate limiting and retry backoff. | `Node.js`, `Express`, `ESM`, `node:test` | 📦 Open Source |
+| **[NeuroDoc AI](https://github.com/Shahar-Yar095/neurodoc-ai)** | RAG Document Intelligence & Vector Knowledge Engine with cosine citations. | `React` · `TypeScript` · `Node.js` · `RAG` | `AI CORE` |
+| **[Aura // Kinetic Scroll](https://github.com/Shahar-Yar095/aura-scroll)** | Kinetic scroll & 3D parallax web showcase with real-time velocity telemetry. | `JavaScript` · `CSS3` · `Vite` | `INTERACTIVE` |
+| **[AeroLink Pro](https://github.com/Shahar-Yar095/AeroLink)** | Hardware-accelerated Android ⟷ PC ADB streaming & backup engine (100 MB/s). | `PowerShell` · `WPF` · `ADB` | `ACTIVE` |
+| **[DevPulse](https://github.com/Shahar-Yar095/devpulse)** | Distributed microservice & API observability dashboard with latency trends. | `React` · `TypeScript` · `Express` | `ACTIVE` |
+| **[TaskStream API](https://github.com/Shahar-Yar095/taskstream-api)** | Async background job queue with rate limiting & exponential backoff retries. | `Node.js` · `Express` · `ESM` | `OPEN SOURCE` |
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20&height=100&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f172a,100:06b6d4&height=95&section=footer" width="100%" alt="Footer" />
 </div>
